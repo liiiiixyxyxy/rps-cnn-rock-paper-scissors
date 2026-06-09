@@ -1,0 +1,17 @@
+# 屏蔽数据集大文件，绝不上传GitHub
+D:/aldownload/
+*.zip
+*.part
+
+# 屏蔽训练好的模型大文件
+*.h5
+*.keras
+
+# Jupyter自动缓存垃圾文件
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Windows系统隐藏文件
+Thumbs.db
+.DS_Store
